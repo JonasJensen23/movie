@@ -1,0 +1,14 @@
+{
+  "name": "Det bliver en movie",
+  "short_name": "Movie",
+  "lang": "da",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c090b",
+  "theme_color": "#0c090b",
+  "icons": [
+    { "src": "ikon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
